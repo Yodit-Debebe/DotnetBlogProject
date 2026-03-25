@@ -1,0 +1,15 @@
+/Users/yodit/BlogNet/BlogStarter.Application/bin/Debug/net10.0/BlogStarter.Application.deps.json
+/Users/yodit/BlogNet/BlogStarter.Application/bin/Debug/net10.0/BlogStarter.Application.dll
+/Users/yodit/BlogNet/BlogStarter.Application/bin/Debug/net10.0/BlogStarter.Application.pdb
+/Users/yodit/BlogNet/BlogStarter.Application/bin/Debug/net10.0/BlogStarter.Domain.dll
+/Users/yodit/BlogNet/BlogStarter.Application/bin/Debug/net10.0/BlogStarter.Domain.pdb
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.csproj.AssemblyReference.cache
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.AssemblyInfoInputs.cache
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.AssemblyInfo.cs
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.csproj.CoreCompileInputs.cache
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStar.50D220C4.Up2Date
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.dll
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/refint/BlogStarter.Application.dll
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/BlogStarter.Application.pdb
+/Users/yodit/BlogNet/BlogStarter.Application/obj/Debug/net10.0/ref/BlogStarter.Application.dll

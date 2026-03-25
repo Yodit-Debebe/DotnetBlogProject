@@ -1,0 +1,6 @@
+@BlogStarter.WebAPI_HostAddress = http://localhost:5034
+
+GET {{BlogStarter.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+/Users/yodit/BlogNet/BlogStarter.Domain/bin/Debug/net10.0/BlogStarter.Domain.deps.json
+/Users/yodit/BlogNet/BlogStarter.Domain/bin/Debug/net10.0/BlogStarter.Domain.dll
+/Users/yodit/BlogNet/BlogStarter.Domain/bin/Debug/net10.0/BlogStarter.Domain.pdb
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/BlogStarter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/BlogStarter.Domain.AssemblyInfoInputs.cache
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/BlogStarter.Domain.AssemblyInfo.cs
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/BlogStarter.Domain.csproj.CoreCompileInputs.cache
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/BlogStarter.Domain.dll
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/refint/BlogStarter.Domain.dll
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/BlogStarter.Domain.pdb
+/Users/yodit/BlogNet/BlogStarter.Domain/obj/Debug/net10.0/ref/BlogStarter.Domain.dll
